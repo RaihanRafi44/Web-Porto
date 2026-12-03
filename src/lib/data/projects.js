@@ -35,7 +35,8 @@ export const projects = [
             'Explore comprehensive details, including synopsis, characters, staff, trailers, and related titles.',
             'Save bookmarks and favorites with cloud synchronization.',
             'Access recently viewed content through local history.',
-            'Sign in securely with a Google account.'
+            'Sign in securely with a Google account.',
+            'Ask questions and get anime or manga recommendations via the built-in chatbot.'
         ],
         featured: true,
         needsDeviceFrame: true,
@@ -53,7 +54,8 @@ export const projects = [
             '/images/projects/anicata/new_anicata/10_All_Lists.webp',
             '/images/projects/anicata/new_anicata/11_Detail_Page_Overview.webp',
             '/images/projects/anicata/new_anicata/12_Detail_Page_Cast_Crew.webp',
-            '/images/projects/anicata/new_anicata/13_Detail_Page_Related.webp'
+            '/images/projects/anicata/new_anicata/13_Detail_Page_Related.webp',
+            '/images/projects/anicata/new_anicata/14_Chatbot_Page.webp'
         ]
     },
     {
